@@ -1012,5 +1012,12 @@
     "stockValue": 94552,
     "loan": -40000,
     "other": -4820
+  },
+  {
+    "date": "2026-12-18",
+    "cash": 0,
+    "stockValue": 97290,
+    "loan": -38709,
+    "other": -4820
   }
 ]
